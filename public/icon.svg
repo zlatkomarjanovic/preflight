@@ -1,4 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
-  <path fill="#f3f3f3" d="M0 0h30v30H0Z"/>
-  <path fill="transparent" stroke="#999" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m12 11-4 4 4 4m6-8 4 4-4 4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" fill="none" role="img" aria-label="Preflight">
+  <rect width="30" height="30" rx="7" fill="url(#pf-bg)"/>
+  <path
+    fill="#fff"
+    d="M9.5 8h6.8c3.1 0 5.2 1.9 5.2 4.7 0 2.3-1.4 3.9-3.5 4.5l4.5 5.3h-3.6l-3.8-4.5H12.5V22H9.5V8zm3 3v4.2h3.5c1.5 0 2.4-.8 2.4-2.1s-.9-2.1-2.4-2.1H12.5z"
+  />
+  <circle cx="22" cy="21" r="5.5" fill="#22C55E"/>
+  <path
+    d="M20.2 21l1.1 1.1 2.5-2.6"
+    stroke="#fff"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <defs>
+    <linearGradient id="pf-bg" x1="4" y1="3" x2="26" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
 </svg>
